@@ -1,0 +1,19 @@
+{
+  "crons": [
+    {
+      "path": "/api/cron/monitor",
+      "schedule": "*/5 * * * *"
+    },
+    {
+      "path": "/api/cron/daily-summary",
+      "schedule": "0 21 * * *"
+    }
+  ],
+  "env": {
+    "ANTHROPIC_API_KEY": "@anthropic_api_key",
+    "SUPABASE_SERVICE_ROLE_KEY": "@supabase_service_role_key",
+    "UPSTASH_REDIS_REST_URL": "@upstash_redis_rest_url",
+    "UPSTASH_REDIS_REST_TOKEN": "@upstash_redis_rest_token",
+    "CRON_SECRET": "@cron_secret"
+  }
+}
